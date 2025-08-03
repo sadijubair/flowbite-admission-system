@@ -43,7 +43,7 @@ pbcchs/
 ### Quick Start
 1. Clone the repository:
    ```bash
-   git clone https://github.com/mohammadsadi63/pbcchs.git
+   git clone https://github.com/sadijubair/flowbite-admission-system.git
    cd pbcchs
    ```
 
@@ -114,12 +114,6 @@ This project is designed for easy migration to Laravel with the following planne
 
 ## License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## Contact
-- **School**: Purba Bakalia City Corporation High School
-- **Email**: hm@pbcchs.edu.bd
-- **Phone**: +880-1234-112233
-- **Address**: 18 No Ward, Purba Bakalia, Miakhan Road, Infront of Anada Soap Factory, Bakalia, Chattogram - 4000
 
 ## Acknowledgments
 - [Flowbite](https://flowbite.com/) for the UI components
